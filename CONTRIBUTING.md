@@ -6,7 +6,9 @@ Thank you for your interest in contributing to TWRP for WSA! This document provi
 
 ## Code of Conduct
 
-By participating in this project, you agree to maintain a respectful and inclusive environment for everyone.
+By participating in this project, you agree to maintain a respectful and inclusive environment for everyone. Read [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) before contributing.
+Please also review [SECURITY.md](SECURITY.md). Do not disclose vulnerabilities in public issues or pull requests.
+
 
 ---
 
