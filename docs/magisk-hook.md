@@ -181,7 +181,7 @@ size scan; `-d` enables debug mode. CI guards fail the build if the binary
 exceeds 200 KB **without** the `mbedtls` string (TLS stripped by mistake).
 
 The registry contract and architecture are documented in
-`https://github.com/WSA-Installer/webdav-client-WSA` (`docs/`).
+`https://github.com/WSA-Next/webdav-client-WSA` (`docs/`).
 
 ---
 

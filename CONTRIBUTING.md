@@ -14,7 +14,7 @@ By participating in this project, you agree to maintain a respectful and inclusi
 
 ### Reporting Bugs
 
-Before creating a bug report, please check [existing issues](https://github.com/WSA-Installer/twrp-for-wsa/issues) to avoid duplicates.
+Before creating a bug report, please check [existing issues](https://github.com/WSA-Next/twrp-for-wsa/issues) to avoid duplicates.
 
 When creating a bug report, include:
 
@@ -61,7 +61,7 @@ Feature suggestions are welcome! Please provide:
 
 ```bash
 # Clone the repository
-git clone https://github.com/WSA-Installer/twrp-for-wsa.git
+git clone https://github.com/WSA-Next/twrp-for-wsa.git
 cd twrp-for-wsa
 
 # Install dependencies
@@ -196,7 +196,7 @@ python twrp.py --status
 
 The TWRP recovery image is built automatically via GitHub Actions:
 
-1. Go to [Actions](https://github.com/WSA-Installer/twrp-for-wsa/actions)
+1. Go to [Actions](https://github.com/WSA-Next/twrp-for-wsa/actions)
 2. Click **Build TWRP x86_64 for WSA**
 3. Click **Run workflow**
 4. Download artifact from the completed run
@@ -238,7 +238,7 @@ By contributing, you agree that your contributions will be licensed under the [S
 
 If you have questions about contributing, feel free to:
 
-- Open a [Discussion](https://github.com/WSA-Installer/twrp-for-wsa/issues)
+- Open a [Discussion](https://github.com/WSA-Next/twrp-for-wsa/issues)
 - Contact via [YouTube](https://www.youtube.com/@AT_Tech_Zone)
 
 Thank you for contributing to TWRP for WSA!

@@ -20,14 +20,14 @@
 
 ### Community
 
-- [GitHub Issues](https://github.com/WSA-Installer/twrp-for-wsa/issues) — Bug reports and feature requests
-- [GitHub Discussions](https://github.com/WSA-Installer/twrp-for-wsa/discussions) — Questions and community support
+- [GitHub Issues](https://github.com/WSA-Next/twrp-for-wsa/issues) — Bug reports and feature requests
+- [GitHub Discussions](https://github.com/WSA-Next/twrp-for-wsa/discussions) — Questions and community support
 - [YouTube](https://www.youtube.com/@AT_Tech_Zone) — Video tutorials and guides
 
 ### Contact
 
-- **Bug Reports**: [GitHub Issues](https://github.com/WSA-Installer/twrp-for-wsa/issues/new)
-- **Feature Requests**: [GitHub Discussions](https://github.com/WSA-Installer/twrp-for-wsa/discussions)
+- **Bug Reports**: [GitHub Issues](https://github.com/WSA-Next/twrp-for-wsa/issues/new)
+- **Feature Requests**: [GitHub Discussions](https://github.com/WSA-Next/twrp-for-wsa/discussions)
 - **Security Issues**: See [SECURITY.md](SECURITY.md)
 
 ## Frequently Asked Questions
@@ -128,7 +128,7 @@ See [Boot Dispatcher](docs/dispatcher.md).
 Before opening a new issue:
 
 1. Check the [Troubleshooting Guide](docs/troubleshooting.md)
-2. Search [existing issues](https://github.com/WSA-Installer/twrp-for-wsa/issues)
+2. Search [existing issues](https://github.com/WSA-Next/twrp-for-wsa/issues)
 3. Run `twrp.exe --status --debug` and include the output
 
 When opening a new issue, include:

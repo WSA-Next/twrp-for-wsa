@@ -105,7 +105,7 @@ gh run download -R WSA-Installer/twrp-for-wsa
 ```
 
 Verified first build — run
-[`36410185473`](https://github.com/WSA-Installer/twrp-for-wsa/actions/runs/36410185473)
+[`36410185473`](https://github.com/WSA-Next/twrp-for-wsa/actions/runs/36410185473)
 (`success`, 2026-09-28):
 
 | Property | Value |

@@ -70,7 +70,7 @@ List of devices attached
 
 ## Download
 
-Download the latest release from the [Releases page](https://github.com/WSA-Installer/twrp-for-wsa/releases/latest):
+Download the latest release from the [Releases page](https://github.com/WSA-Next/twrp-for-wsa/releases/latest):
 
 | File | Description |
 |:-----|:------------|

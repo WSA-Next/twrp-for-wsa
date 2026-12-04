@@ -1,7 +1,7 @@
 <div align="center">
 
-<a href="https://github.com/WSA-Installer/twrp-for-wsa">
-  <img src="https://raw.githubusercontent.com/WSA-Installer/twrp-for-wsa/main/assets/twrp.png" alt="TWRP for WSA" width="120">
+<a href="https://github.com/WSA-Next/twrp-for-wsa">
+  <img src="https://raw.githubusercontent.com/WSA-Next/twrp-for-wsa/main/assets/twrp.png" alt="TWRP for WSA" width="120">
 </a>
 
 # TWRP for WSA
@@ -16,9 +16,9 @@
 
 **One-click TWRP recovery injected into WSA — toggle between recovery and Android with a single command.**
 
-Part of the [WSA Installer](https://github.com/WSA-Installer) organization.
+Part of the [WSA Next](https://github.com/WSA-Next) organization.
 
-[Download twrp.exe](https://github.com/WSA-Installer/twrp-for-wsa/releases/latest) · [Installation Guide](docs/installation.md) · [Commands](docs/commands.md) · [Architecture](docs/architecture.md) · [Source Code](twrp.py)
+[Download twrp.exe](https://github.com/WSA-Next/twrp-for-wsa/releases/latest) · [Installation Guide](docs/installation.md) · [Commands](docs/commands.md) · [Architecture](docs/architecture.md) · [Source Code](twrp.py)
 
 </div>
 
@@ -175,7 +175,7 @@ The official WSA installation does not include any recovery mode. If something g
 
 ### Step 1 — Download
 
-Download `twrp.exe` from the [latest release](https://github.com/WSA-Installer/twrp-for-wsa/releases/latest).
+Download `twrp.exe` from the [latest release](https://github.com/WSA-Next/twrp-for-wsa/releases/latest).
 
 | File | Size | Description |
 |:-----|:-----|:------------|
@@ -483,7 +483,7 @@ twrp-for-wsa/
 
 ```bash
 # Clone
-git clone https://github.com/WSA-Installer/twrp-for-wsa.git
+git clone https://github.com/WSA-Next/twrp-for-wsa.git
 cd twrp-for-wsa
 
 # Install dependencies
@@ -503,7 +503,7 @@ python twrp.py --enable-twrp
 
 The TWRP recovery image is built automatically from source:
 
-1. Go to [Actions](https://github.com/WSA-Installer/twrp-for-wsa/actions)
+1. Go to [Actions](https://github.com/WSA-Next/twrp-for-wsa/actions)
 2. Click **Build TWRP x86_64 for WSA**
 3. Click **Run workflow**
 4. Wait ~60 minutes
@@ -582,7 +582,7 @@ The TWRP recovery image is built automatically from source:
 
 [![YouTube](https://img.shields.io/badge/YouTube-AT_Tech_Zone-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@AT_Tech_Zone)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-donate-yellow?style=for-the-badge&logo=buy-me-a-coffee)](https://buymeacoffee.com/mrcyberdev)
-[![GitHub](https://img.shields.io/badge/GitHub-WSA--Installer-1B72C0?style=for-the-badge&logo=github)](https://github.com/WSA-Installer)
+[![GitHub](https://img.shields.io/badge/GitHub-WSA--Installer-1B72C0?style=for-the-badge&logo=github)](https://github.com/WSA-Next)
 
 </div>
 
@@ -596,7 +596,7 @@ The TWRP recovery image is built automatically from source:
 | TWRP Source Build | [minimal-manifest-twrp](https://github.com/minimal-manifest-twrp) | TWRP AOSP manifest |
 | Dispatcher | `init.c` (this repo) | Boot decision binary (compiled with musl-gcc) |
 | CLI Tool | `twrp.py` (this repo) | Injection, toggle, status, modules, IMG Manager |
-| WSA Installer | [AT Tech Zone](https://www.youtube.com/@AT_Tech_Zone) | Parent project |
+| WSA Next | [AT Tech Zone](https://www.youtube.com/@AT_Tech_Zone) | Parent project |
 | WSA Builds | [MustardChef/WSABuilds](https://github.com/MustardChef/WSABuilds) | Pre-built WSA archives |
 
 <br>
@@ -613,7 +613,7 @@ This project is licensed under the **Source-Available / Community-Extension Lice
 
 [![YouTube](https://img.shields.io/badge/YouTube-AT_Tech_Zone-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@AT_Tech_Zone)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-donate-yellow?style=for-the-badge&logo=buy-me-a-coffee)](https://buymeacoffee.com/mrcyberdev)
-[![GitHub](https://img.shields.io/badge/GitHub-WSA--Installer-1B72C0?style=for-the-badge&logo=github)](https://github.com/WSA-Installer)
+[![GitHub](https://img.shields.io/badge/GitHub-WSA--Installer-1B72C0?style=for-the-badge&logo=github)](https://github.com/WSA-Next)
 
 ---
 

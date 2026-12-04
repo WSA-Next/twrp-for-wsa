@@ -55,7 +55,7 @@ Planned features and improvements for TWRP for WSA.
 
 ## Ideas
 
-- Integration with WSA Installer for seamless setup
+- Integration with WSA Next for seamless setup
 - Automated Magisk root detection
 - Custom TWRP theme builder
 - Recovery mode auto-start on WSA crash
