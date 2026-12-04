@@ -42,7 +42,7 @@ TWRP for WSA is an open-source project. We welcome contributions of all kinds:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/WSA-Installer/twrp-for-wsa.git
+git clone https://github.com/WSA-Next/twrp-for-wsa.git
 cd twrp-for-wsa
 ```
 
@@ -145,7 +145,7 @@ test: add unit tests for CpioUtils
 
 The TWRP recovery image is built automatically via GitHub Actions:
 
-1. Go to [Actions](https://github.com/WSA-Installer/twrp-for-wsa/actions)
+1. Go to [Actions](https://github.com/WSA-Next/twrp-for-wsa/actions)
 2. Click **Build TWRP x86_64 for WSA**
 3. Click **Run workflow**
 4. Wait ~60 minutes
