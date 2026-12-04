@@ -39,7 +39,7 @@ No. TWRP for WSA modifies only WSA's `initrd.img` and does not affect the host W
 
 ### How do I install TWRP for WSA?
 
-1. Download `twrp.exe` and `twrp.7z` from the [latest release](https://github.com/WSA-Installer/twrp-for-wsa/releases/latest)
+1. Download `twrp.exe` and `twrp.7z` from the [latest release](https://github.com/WSA-Next/twrp-for-wsa/releases/latest)
 2. Open a terminal as administrator
 3. Run: `twrp.exe --inject twrp.7z`
 4. Enable TWRP: `twrp.exe --enable-twrp`
