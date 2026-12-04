@@ -2,7 +2,7 @@
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability within TWRP for WSA, please send an email to **[https://github.com/WSA-Installer/twrp-for-wsa/issues](https://github.com/WSA-Installer/twrp-for-wsa/issues)**. All security vulnerabilities will be promptly addressed.
+If you discover a security vulnerability within TWRP for WSA, please send an email to **[https://github.com/WSA-Next/twrp-for-wsa/issues](https://github.com/WSA-Next/twrp-for-wsa/issues)**. All security vulnerabilities will be promptly addressed.
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 
