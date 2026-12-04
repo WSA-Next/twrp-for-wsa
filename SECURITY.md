@@ -2,9 +2,7 @@
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability within TWRP for WSA, please send an email to **[https://github.com/WSA-Next/twrp-for-wsa/issues](https://github.com/WSA-Next/twrp-for-wsa/issues)**. All security vulnerabilities will be promptly addressed.
-
-**Please do not report security vulnerabilities through public GitHub issues.**
+If you discover a security vulnerability, do not disclose it in public issues, pull requests, or discussions. Use GitHub's **Report a vulnerability** option in the repository Security tab, if enabled. If unavailable, contact the repository maintainers privately through GitHub and request a secure reporting channel. Remove credentials, personal data, and sensitive logs from reports.
 
 ### What to include
 
