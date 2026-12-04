@@ -262,7 +262,7 @@ hand. Details: [IMG Manager](img-manager.md#backups).
 
 ## Getting Help
 
-1. Check [GitHub Issues](https://github.com/WSA-Installer/twrp-for-wsa/issues)
-2. Open a new [Bug Report](https://github.com/WSA-Installer/twrp-for-wsa/issues/new)
+1. Check [GitHub Issues](https://github.com/WSA-Next/twrp-for-wsa/issues)
+2. Open a new [Bug Report](https://github.com/WSA-Next/twrp-for-wsa/issues/new)
 3. Include output of `twrp.exe --status --debug`
 4. Include your WSA version and Windows version
